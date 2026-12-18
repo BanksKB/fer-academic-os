@@ -8,9 +8,15 @@
   <meta name="description" content="Planiranje studijskih obveza s izmišljenim podacima.">
   <title>FER Academic OS · Demo</title>
   <link rel="stylesheet" href="styles.css">
+  <style>
+    .demo-note { display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:5px 12px; padding:10px 16px; background:#e7f4f5; color:#16454b; border-bottom:1px solid #bddfe1; font-size:14px; line-height:1.45; text-align:center }
+    .demo-note strong { background:#00616f; color:white; border-radius:4px; padding:3px 8px; font-size:11px; letter-spacing:.08em }
+  </style>
 </head>
 <body>
+  <aside class="demo-note" aria-label="O demo verziji"><strong>DEMO</strong><span>Svi prikazani podaci su izmišljeni i služe isključivo za demonstraciju aplikacije.</span></aside>
   <div id="app"></div>
   <script type="module" src="app.js"></script>
 </body>
 </html>
+
